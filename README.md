@@ -307,9 +307,9 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 👨‍💻 Author
 
-**Darshuu**
+
+
 
 ### 📌 Project
 
